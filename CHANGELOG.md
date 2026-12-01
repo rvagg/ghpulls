@@ -1,3 +1,9 @@
+## [2.0.17](https://github.com/rvagg/ghpulls/compare/v2.0.16...v2.0.17) (2026-12-01)
+
+### Trivial Changes
+
+* **deps-dev:** bump semantic-release from 25.0.9 to 26.0.1 ([#25](https://github.com/rvagg/ghpulls/issues/25)) ([d31b3ed](https://github.com/rvagg/ghpulls/commit/d31b3ed27686ba8eb3f272b09755bdff668f8afd))
+
 ## [2.0.16](https://github.com/rvagg/ghpulls/compare/v2.0.15...v2.0.16) (2026-12-01)
 
 ### Trivial Changes
