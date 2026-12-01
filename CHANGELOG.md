@@ -1,3 +1,9 @@
+## [2.0.16](https://github.com/rvagg/ghpulls/compare/v2.0.15...v2.0.16) (2026-12-01)
+
+### Trivial Changes
+
+* **deps:** bump the github-actions-minor-patch group with 2 updates ([#24](https://github.com/rvagg/ghpulls/issues/24)) ([beea287](https://github.com/rvagg/ghpulls/commit/beea28700180fbd5aaa829f27bc763f5e8d3d998))
+
 ## [2.0.15](https://github.com/rvagg/ghpulls/compare/v2.0.14...v2.0.15) (2026-11-04)
 
 ### Trivial Changes
